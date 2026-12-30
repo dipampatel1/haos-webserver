@@ -1,0 +1,16 @@
+name: "Web Server"
+slug: "webserver"
+version: "1.0.0"
+stage: "stable"
+description: "Simple static web server for Techie-built webpages (serves /share/www on port 8080)"
+url: "https://github.com/dipampatel1/haos-webserver"
+arch:
+  - amd64
+homeassistant: "2024.1.0"
+init: false
+boot: auto
+ports:
+  8080/tcp: 8080
+map:
+  - type: share
+    read_only: false
