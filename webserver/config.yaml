@@ -7,6 +7,8 @@ url: "https://github.com/dipampatel1/haos-webserver"
 arch:
   - amd64
 homeassistant: "2024.1.0"
+build_from:
+  amd64: "alpine:latest"
 init: false
 boot: auto
 ports:
