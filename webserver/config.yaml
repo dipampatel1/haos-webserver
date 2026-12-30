@@ -1,6 +1,6 @@
 name: "Web Server"
 slug: "webserver"
-version: "1.0.0"
+version: "1.0.1"
 stage: "stable"
 description: "Simple static web server for Techie-built webpages (serves /share/www on port 8080)"
 url: "https://github.com/dipampatel1/haos-webserver"

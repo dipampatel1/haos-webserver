@@ -1,5 +1,8 @@
 FROM alpine:latest
 
+RUN apk add --no-cache nginx
+
+COPY nginx.conf /etc/nginx/nginx.conf
 COPY run.sh /run.sh
 RUN chmod +x /run.sh
 
